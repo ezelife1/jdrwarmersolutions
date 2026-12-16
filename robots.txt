@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://jdrwarmersolutionsltd.co.uk/sitemap.xml
